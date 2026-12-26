@@ -1,12 +1,10 @@
-#
+[![Alí León Ainagas, WordPress & Front-end Webmaster. Be amazed to create infinitely.](banner.jpg)](https://ajlandev.org)
 
-![MYBANNER](ALABANNERFIX.png)
+### The web developer who builds it, ships it and keeps it running.
 
-</br>
+I'm a webmaster who loves WordPress and front-end work. I build the site, launch it and stick around to keep it healthy. AI is part of my everyday toolkit: I set up agents, LLM integrations and MCP workflows that take the repetitive work off a team's plate.
 
-> _Hey there!_ As you know, my name is Alí. The most relevant thing about me is that I love learning, not only about programming but everything in the world! I'm also a Front-End Web Dev, UI/UX prototype design rookie and a _(upcoming)_ digital artist.
-
-</br>
+[ajlandev.org](https://ajlandev.org)
 
 ```javascript
 const createSomething = async(day) => {
@@ -23,10 +21,6 @@ const createSomething = async(day) => {
 createSomething('today');
 ```
 
-</br>
+### Languages and tools
 
-**_Languages and tools_**
-
-</br>
-
-![MYSTACK](STACKSIMPLE.png)
+![WordPress, WooCommerce, Shopify, PHP, MySQL, HTML5, CSS, JavaScript, TypeScript, React, Next.js, Astro, Node.js, Figma, Git and Claude](stack.png)
